@@ -1,0 +1,100 @@
+<mxfile host="65bd71144e" scale="2" border="10">
+    <diagram id="WAlJI9_NEb50R3zIIakR" name="第 1 页">
+        <mxGraphModel dx="757" dy="554" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-63" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-47" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-50">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="共享数据" vertex="1">
+                    <mxGeometry height="40" width="120" x="120" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-66" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-48" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-52">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-48" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="私有数据" vertex="1">
+                    <mxGeometry height="40" width="120" x="120" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-72" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-49" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-53">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="代码" vertex="1">
+                    <mxGeometry height="40" width="120" x="120" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-65" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-50" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-62">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="VvarData" vertex="1">
+                    <mxGeometry height="40" width="120" x="280" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="管理内容" vertex="1">
+                    <mxGeometry height="40" width="120" x="120" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-68" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-52" style="edgeStyle=none;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-58">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-69" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-52" style="edgeStyle=none;html=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-56">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-52" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="全局变量" vertex="1">
+                    <mxGeometry height="40" width="120" x="280" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-73" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-53" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-57">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-53" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="函数" vertex="1">
+                    <mxGeometry height="40" width="120" x="280" y="720" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="源代码" vertex="1">
+                    <mxGeometry height="40" width="120" x="280" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="so文件" vertex="1">
+                    <mxGeometry height="40" width="120" x="440" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-71" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-56" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-60">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-56" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="可读写数据段&lt;div&gt;RW&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="440" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-74" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-57" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-59">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-57" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="代码段（位置无关）&lt;div&gt;RX&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="440" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-70" edge="1" parent="1" source="NiCgWH5obZ2QfO-V7vgN-58" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="NiCgWH5obZ2QfO-V7vgN-61">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-58" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="只读数据段&lt;div&gt;R&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="440" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-59" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="vDSO代码段&lt;div&gt;RX，共享&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="600" y="760" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-60" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="vDSO可读写数据段&lt;div&gt;RW，私有&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="600" y="680" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-61" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="vDSO只读数据段&lt;div&gt;R，私有&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="600" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-62" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="VVAR段&lt;div&gt;RW，共享&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="600" y="520" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-64" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="内存" vertex="1">
+                    <mxGeometry height="40" width="120" x="600" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-75" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="图中权限标记：R-可读，W-可写，X-可执行" vertex="1">
+                    <mxGeometry height="30" width="250" x="120" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-77" parent="1" style="shape=curlyBracket;whiteSpace=wrap;html=1;rounded=1;labelPosition=left;verticalLabelPosition=middle;align=right;verticalAlign=middle;labelPerimeter=1;rotation=180;" value="" vertex="1">
+                    <mxGeometry height="120" width="20" x="730" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="NiCgWH5obZ2QfO-V7vgN-78" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="vDSO私有段" vertex="1">
+                    <mxGeometry height="40" width="80" x="750" y="640" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
